@@ -42,8 +42,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13", "3.14"]
-        runs-on: [ubuntu-latest, macos-14]
+        python-version: ["3.11", "3.12", "3.13", "3.14", "3.15"]
+        runs-on: [ubuntu-latest, macos-latest]
         include:
           - python-version: "3.x"
             runs-on: ubuntu-latest
